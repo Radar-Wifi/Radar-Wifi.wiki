@@ -5,4 +5,4 @@ Dans le cadre d'un projet de développement de logiciel libre, nous avons décid
 Pour faire cette application, nous utiliserons :
 * HTML
 * CSS
-* Javascript (Chart.js pour la création des graphes)
+* Javascript ([Charts.js](http://www.chartjs.org/) pour la création des graphes)
